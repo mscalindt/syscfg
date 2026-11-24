@@ -11,7 +11,7 @@ MAN1DIR = $(PREFIX)/share/man/man1
 FORCE:
 
 ./$(PROG): ./lib/shell-glossary/shell-glossary ./src/$(PROG).sh
-	@sh ./scripts/build.sh "$(PROG)" $^
+	@sh ./scripts/build.sh $@ $^
 ./lib/shell-glossary/shell-glossary: FORCE
 	@(cd lib/shell-glossary && $(MAKE))
 
