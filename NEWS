@@ -1,6 +1,12 @@
 syscfg NEWS
 
 
+2026-12-03 - 2026-12-03
+=======================
+* Synced shell-glossary to release 20261203. For more information, refer to
+  the corresponding documentation.
+
+
 2026-11-23 - 2026-11-23
 =======================
 * Clarified in documentation that __write() is not subject to state changes by
