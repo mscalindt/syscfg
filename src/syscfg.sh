@@ -91,7 +91,7 @@ _usage() {
 
 _version() {
     printf "%s\n" \
-'syscfg 20261123'
+'syscfg 20261203'
 }
 
 helper_functions() { # START helper_functions
